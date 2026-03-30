@@ -1,0 +1,5 @@
+{
+  "name": "Task AI: Emotional Humanoid Companion",
+  "description": "An advanced Emotional Humanoid Companion with adaptive personality, sentiment analysis, and proactive task management.",
+  "requestFramePermissions": ["microphone"]
+}
